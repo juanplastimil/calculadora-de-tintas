@@ -1,0 +1,5 @@
+{
+  "name": "Calculadora de Tintas",
+  "description": "Una aplicación simple para calcular con precisión las mezclas de tintas según los porcentajes del Pantone y el peso inicial de un color. Ayuda a evitar el cálculo a ojo y garantiza la consistencia del color.",
+  "requestFramePermissions": []
+}
